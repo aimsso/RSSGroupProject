@@ -1,0 +1,61 @@
+[1.008s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_utils': PYTHONPATH=/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_utils build --build-base /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build install --record /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/install.log --install-scripts $base/lib/rosbot_utils --single-version-externally-managed install_data
+[1.156s] running egg_info
+[1.156s] creating ../../../build/rosbot_utils/rosbot_utils.egg-info
+[1.157s] writing ../../../build/rosbot_utils/rosbot_utils.egg-info/PKG-INFO
+[1.157s] writing dependency_links to ../../../build/rosbot_utils/rosbot_utils.egg-info/dependency_links.txt
+[1.157s] writing entry points to ../../../build/rosbot_utils/rosbot_utils.egg-info/entry_points.txt
+[1.157s] writing requirements to ../../../build/rosbot_utils/rosbot_utils.egg-info/requires.txt
+[1.157s] writing top-level names to ../../../build/rosbot_utils/rosbot_utils.egg-info/top_level.txt
+[1.157s] writing manifest file '../../../build/rosbot_utils/rosbot_utils.egg-info/SOURCES.txt'
+[1.158s] reading manifest file '../../../build/rosbot_utils/rosbot_utils.egg-info/SOURCES.txt'
+[1.158s] writing manifest file '../../../build/rosbot_utils/rosbot_utils.egg-info/SOURCES.txt'
+[1.158s] running build
+[1.158s] running build_py
+[1.158s] creating /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build
+[1.158s] creating /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib
+[1.158s] creating /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils
+[1.159s] copying rosbot_utils/create_config_dir.py -> /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils
+[1.159s] copying rosbot_utils/flash_firmware.py -> /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils
+[1.159s] copying rosbot_utils/flash_firmware_uart.py -> /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils
+[1.159s] copying rosbot_utils/utils.py -> /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils
+[1.159s] copying rosbot_utils/__init__.py -> /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils
+[1.159s] copying rosbot_utils/flash_firmware_usb.py -> /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils
+[1.159s] running install
+[1.160s] running install_lib
+[1.160s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils
+[1.160s] copying /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils/create_config_dir.py -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils
+[1.160s] copying /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils/flash_firmware.py -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils
+[1.160s] copying /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils/flash_firmware_uart.py -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils
+[1.160s] copying /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils/utils.py -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils
+[1.160s] copying /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils/__init__.py -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils
+[1.160s] copying /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/build/lib/rosbot_utils/flash_firmware_usb.py -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils
+[1.170s] byte-compiling /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils/create_config_dir.py to create_config_dir.cpython-310.pyc
+[1.170s] byte-compiling /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils/flash_firmware.py to flash_firmware.cpython-310.pyc
+[1.171s] byte-compiling /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils/flash_firmware_uart.py to flash_firmware_uart.cpython-310.pyc
+[1.176s] byte-compiling /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils/utils.py to utils.cpython-310.pyc
+[1.176s] byte-compiling /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils/__init__.py to __init__.cpython-310.pyc
+[1.176s] byte-compiling /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils/flash_firmware_usb.py to flash_firmware_usb.cpython-310.pyc
+[1.177s] running install_data
+[1.177s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/ament_index
+[1.177s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/ament_index/resource_index
+[1.177s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/ament_index/resource_index/packages
+[1.177s] copying resource/rosbot_utils -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/ament_index/resource_index/packages
+[1.177s] copying package.xml -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils
+[1.177s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/config
+[1.177s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/config/rosbot
+[1.177s] copying config/rosbot/laser_filter.yaml -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/config/rosbot
+[1.178s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/config/rosbot_xl
+[1.178s] copying config/rosbot_xl/laser_filter.yaml -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/config/rosbot_xl
+[1.178s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/firmware
+[1.178s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/firmware/rosbot
+[1.178s] copying firmware/rosbot/v0.11.0.bin -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/firmware/rosbot
+[1.179s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/firmware/rosbot_xl
+[1.179s] copying firmware/rosbot_xl/v1.4.0.bin -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/firmware/rosbot_xl
+[1.179s] creating /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/launch
+[1.180s] copying launch/laser_filter.launch.py -> /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/share/rosbot_utils/launch
+[1.180s] running install_egg_info
+[1.181s] Copying ../../../build/rosbot_utils/rosbot_utils.egg-info to /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/python3.10/site-packages/rosbot_utils-0.15.2-py3.10.egg-info
+[1.181s] running install_scripts
+[1.196s] Installing create_config_dir script to /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/rosbot_utils
+[1.196s] Installing flash_firmware script to /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils/lib/rosbot_utils
+[1.196s] writing list of installed files to '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_utils/install.log'

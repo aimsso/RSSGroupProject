@@ -1,0 +1,24 @@
+[0.079s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_controller:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_bringup:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman:/opt/ros/humble /usr/bin/cmake --build /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy -- -j8 -l8
+[0.142s] Invoked command in '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_controller:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_bringup:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman:/opt/ros/humble /usr/bin/cmake --build /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy -- -j8 -l8
+[0.142s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_controller:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_bringup:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman:/opt/ros/humble /usr/bin/cmake --install /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy
+[0.147s] -- Install configuration: ""
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/config
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/config/joy.yaml
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/launch
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/launch/joy.launch.py
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/ament_index/resource_index/package_run_dependencies/rosbot_joy
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/ament_index/resource_index/parent_prefix_path/rosbot_joy
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/ament_prefix_path.sh
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/ament_prefix_path.dsv
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/path.sh
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/path.dsv
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.bash
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.sh
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.zsh
+[0.147s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.dsv
+[0.148s] -- Installing: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/package.dsv
+[0.148s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/ament_index/resource_index/packages/rosbot_joy
+[0.148s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/cmake/rosbot_joyConfig.cmake
+[0.148s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/cmake/rosbot_joyConfig-version.cmake
+[0.148s] -- Up-to-date: /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/package.xml
+[0.185s] Invoked command in '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_controller:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_bringup:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman:/opt/ros/humble /usr/bin/cmake --install /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy

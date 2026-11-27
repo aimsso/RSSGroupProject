@@ -1,0 +1,15 @@
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/ament_index/resource_index/package_run_dependencies/rosbot
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/ament_index/resource_index/parent_prefix_path/rosbot
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/environment/ament_prefix_path.sh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/environment/ament_prefix_path.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/environment/path.sh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/environment/path.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/local_setup.bash
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/local_setup.sh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/local_setup.zsh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/local_setup.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/package.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/ament_index/resource_index/packages/rosbot
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/cmake/rosbotConfig.cmake
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/cmake/rosbotConfig-version.cmake
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot/share/rosbot/package.xml

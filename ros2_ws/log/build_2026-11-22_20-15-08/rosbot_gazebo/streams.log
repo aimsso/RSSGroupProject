@@ -1,0 +1,18 @@
+[1.044s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_gazebo': PYTHONPATH=/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_gazebo build --build-base /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_gazebo/build install --record /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_gazebo/install.log --install-scripts $base/lib/rosbot_gazebo --single-version-externally-managed install_data
+[1.177s] running egg_info
+[1.177s] writing ../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/PKG-INFO
+[1.178s] writing dependency_links to ../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/dependency_links.txt
+[1.178s] writing entry points to ../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/entry_points.txt
+[1.178s] writing requirements to ../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/requires.txt
+[1.178s] writing top-level names to ../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/top_level.txt
+[1.178s] reading manifest file '../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/SOURCES.txt'
+[1.179s] writing manifest file '../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/SOURCES.txt'
+[1.179s] running build
+[1.179s] running install
+[1.179s] running install_data
+[1.179s] running install_egg_info
+[1.181s] removing '/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo/lib/python3.10/site-packages/rosbot_gazebo-0.15.2-py3.10.egg-info' (and everything under it)
+[1.181s] Copying ../../../build/rosbot_gazebo/rosbot_gazebo.egg-info to /home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo/lib/python3.10/site-packages/rosbot_gazebo-0.15.2-py3.10.egg-info
+[1.182s] running install_scripts
+[1.196s] writing list of installed files to '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_gazebo/install.log'
+[1.345s] Invoked command in '/home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_gazebo' returned '0': PYTHONPATH=/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_gazebo build --build-base /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_gazebo/build install --record /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_gazebo/install.log --install-scripts $base/lib/rosbot_gazebo --single-version-externally-managed install_data

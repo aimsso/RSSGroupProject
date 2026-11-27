@@ -1,0 +1,6 @@
+source;share/b31ys_kalman/hook/pythonpath.ps1
+source;share/b31ys_kalman/hook/pythonpath.dsv
+source;share/b31ys_kalman/hook/pythonpath.sh
+source;share/b31ys_kalman/hook/ament_prefix_path.ps1
+source;share/b31ys_kalman/hook/ament_prefix_path.dsv
+source;share/b31ys_kalman/hook/ament_prefix_path.sh

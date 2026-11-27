@@ -1,0 +1,27 @@
+[0.815s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/src/b31ys_kalman': PYTHONPATH=/home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/b31ys_kalman build --build-base /home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/build install --record /home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/install.log --install-scripts $base/lib/b31ys_kalman --single-version-externally-managed install_data
+[0.934s] running egg_info
+[0.934s] writing ../../build/b31ys_kalman/b31ys_kalman.egg-info/PKG-INFO
+[0.934s] writing dependency_links to ../../build/b31ys_kalman/b31ys_kalman.egg-info/dependency_links.txt
+[0.934s] writing entry points to ../../build/b31ys_kalman/b31ys_kalman.egg-info/entry_points.txt
+[0.934s] writing requirements to ../../build/b31ys_kalman/b31ys_kalman.egg-info/requires.txt
+[0.934s] writing top-level names to ../../build/b31ys_kalman/b31ys_kalman.egg-info/top_level.txt
+[0.935s] reading manifest file '../../build/b31ys_kalman/b31ys_kalman.egg-info/SOURCES.txt'
+[0.935s] writing manifest file '../../build/b31ys_kalman/b31ys_kalman.egg-info/SOURCES.txt'
+[0.935s] running build
+[0.935s] running build_py
+[0.936s] running install
+[0.936s] running install_lib
+[0.937s] running install_data
+[0.937s] copying students/bsc/README.md -> /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/b31ys_kalman/students/bsc
+[0.937s] creating /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/ament_index
+[0.937s] creating /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/ament_index/resource_index
+[0.937s] creating /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/ament_index/resource_index/packages
+[0.937s] copying resource/b31ys_kalman -> /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/ament_index/resource_index/packages
+[0.937s] copying package.xml -> /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/b31ys_kalman
+[0.937s] copying README.md -> /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/b31ys_kalman
+[0.937s] creating /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/b31ys_kalman/launch
+[0.937s] copying launch/robot.launch.py -> /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/b31ys_kalman/launch
+[0.937s] copying launch/kalman_execution.launch.py -> /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/b31ys_kalman/launch
+[0.937s] creating /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/share/b31ys_kalman/students/beng
+[0.937s] error: can't copy 'students/beng/README.md': doesn't exist or not a regular file
+[0.952s] Invoked command in '/home/aimee/Assignment3RSS/ros2_ws/src/b31ys_kalman' returned '1': PYTHONPATH=/home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/b31ys_kalman build --build-base /home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/build install --record /home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/install.log --install-scripts $base/lib/b31ys_kalman --single-version-externally-managed install_data

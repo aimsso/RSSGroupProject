@@ -1,0 +1,17 @@
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/config/joy.yaml
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/launch/joy.launch.py
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/ament_index/resource_index/package_run_dependencies/rosbot_joy
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/ament_index/resource_index/parent_prefix_path/rosbot_joy
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/ament_prefix_path.sh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/ament_prefix_path.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/path.sh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/environment/path.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.bash
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.sh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.zsh
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/local_setup.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/package.dsv
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/ament_index/resource_index/packages/rosbot_joy
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/cmake/rosbot_joyConfig.cmake
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/cmake/rosbot_joyConfig-version.cmake
+/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy/share/rosbot_joy/package.xml

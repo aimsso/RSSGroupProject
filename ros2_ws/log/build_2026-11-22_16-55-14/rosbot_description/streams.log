@@ -1,0 +1,19 @@
+[0.028s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_description': CMAKE_PREFIX_PATH=/home/aimee/Assignment3RSS/ros2_ws/install/husarion_components_description:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_localization:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_description:/home/aimee/Assignment3RSS/ros2_ws/install/husarion_gz_worlds:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_controller:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_bringup:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman:/opt/ros/humble /usr/bin/cmake /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_description -DCMAKE_INSTALL_PREFIX=/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_description
+[0.135s] -- The C compiler identification is GNU 11.4.0
+[0.164s] -- The CXX compiler identification is GNU 11.4.0
+[0.169s] -- Detecting C compiler ABI info
+[0.332s] -- Detecting C compiler ABI info - done
+[0.335s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.335s] -- Detecting C compile features
+[0.335s] -- Detecting C compile features - done
+[0.336s] -- Detecting CXX compiler ABI info
+[0.405s] -- Detecting CXX compiler ABI info - done
+[0.409s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.409s] -- Detecting CXX compile features
+[0.409s] -- Detecting CXX compile features - done
+[0.411s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.515s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.573s] -- Found ament_cmake_pytest: 1.3.14 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[0.997s] -- Configuring done
+[1.000s] -- Generating done
+[1.001s] -- Build files have been written to: /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_description

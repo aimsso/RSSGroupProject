@@ -1,0 +1,24 @@
+running egg_info
+writing ../../build/b31ys_kalman/b31ys_kalman.egg-info/PKG-INFO
+writing dependency_links to ../../build/b31ys_kalman/b31ys_kalman.egg-info/dependency_links.txt
+writing entry points to ../../build/b31ys_kalman/b31ys_kalman.egg-info/entry_points.txt
+writing requirements to ../../build/b31ys_kalman/b31ys_kalman.egg-info/requires.txt
+writing top-level names to ../../build/b31ys_kalman/b31ys_kalman.egg-info/top_level.txt
+reading manifest file '../../build/b31ys_kalman/b31ys_kalman.egg-info/SOURCES.txt'
+writing manifest file '../../build/b31ys_kalman/b31ys_kalman.egg-info/SOURCES.txt'
+running build
+running build_py
+copying b31ys_kalman/kalman_filter_template.py -> /home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/build/lib/b31ys_kalman
+running install
+running install_lib
+copying /home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/build/lib/b31ys_kalman/kalman_filter_template.py -> /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/python3.10/site-packages/b31ys_kalman
+byte-compiling /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/python3.10/site-packages/b31ys_kalman/kalman_filter_template.py to kalman_filter_template.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/python3.10/site-packages/b31ys_kalman-2.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/b31ys_kalman/b31ys_kalman.egg-info to /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/python3.10/site-packages/b31ys_kalman-2.0.0-py3.10.egg-info
+running install_scripts
+Installing fake_sensors script to /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/b31ys_kalman
+Installing kalman_filter_template script to /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/b31ys_kalman
+Installing student_trajectory script to /home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman/lib/b31ys_kalman
+writing list of installed files to '/home/aimee/Assignment3RSS/ros2_ws/build/b31ys_kalman/install.log'

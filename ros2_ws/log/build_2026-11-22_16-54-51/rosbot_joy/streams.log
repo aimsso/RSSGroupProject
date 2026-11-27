@@ -1,0 +1,18 @@
+[0.011s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_controller:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_bringup:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman:/opt/ros/humble /usr/bin/cmake /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_joy -DCMAKE_INSTALL_PREFIX=/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy
+[0.071s] -- The C compiler identification is GNU 11.4.0
+[0.127s] -- The CXX compiler identification is GNU 11.4.0
+[0.143s] -- Detecting C compiler ABI info
+[0.205s] -- Detecting C compiler ABI info - done
+[0.210s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.210s] -- Detecting C compile features
+[0.210s] -- Detecting C compile features - done
+[0.212s] -- Detecting CXX compiler ABI info
+[0.323s] -- Detecting CXX compiler ABI info - done
+[0.323s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.323s] -- Detecting CXX compile features
+[0.323s] -- Detecting CXX compile features - done
+[0.323s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.424s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.529s] -- Configuring done
+[0.531s] -- Generating done
+[0.532s] -- Build files have been written to: /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy
