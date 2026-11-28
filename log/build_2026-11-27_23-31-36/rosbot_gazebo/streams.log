@@ -1,0 +1,29 @@
+[0.836s] Invoking command in '/home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_gazebo': PYTHONPATH=/home/aimee/RSSGroupProject/build/rosbot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/RSSGroupProject/install/rosbot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/rosbot_gazebo build --build-base /home/aimee/RSSGroupProject/build/rosbot_gazebo/build install --record /home/aimee/RSSGroupProject/build/rosbot_gazebo/install.log --install-scripts $base/lib/rosbot_gazebo --single-version-externally-managed install_data
+[0.966s] running egg_info
+[0.967s] creating ../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info
+[0.967s] writing ../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/PKG-INFO
+[0.967s] writing dependency_links to ../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/dependency_links.txt
+[0.967s] writing entry points to ../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/entry_points.txt
+[0.967s] writing requirements to ../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/requires.txt
+[0.967s] writing top-level names to ../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/top_level.txt
+[0.967s] writing manifest file '../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/SOURCES.txt'
+[0.968s] reading manifest file '../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/SOURCES.txt'
+[0.968s] writing manifest file '../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info/SOURCES.txt'
+[0.968s] running build
+[0.968s] running install
+[0.969s] running install_data
+[0.969s] creating /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/ament_index
+[0.969s] creating /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/ament_index/resource_index
+[0.969s] creating /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/ament_index/resource_index/packages
+[0.969s] copying resource/rosbot_gazebo -> /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/ament_index/resource_index/packages
+[0.969s] copying package.xml -> /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/rosbot_gazebo
+[0.970s] creating /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/rosbot_gazebo/launch
+[0.970s] copying launch/simulation.launch.py -> /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/rosbot_gazebo/launch
+[0.970s] copying launch/spawn_robot.launch.py -> /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/rosbot_gazebo/launch
+[0.970s] creating /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/rosbot_gazebo/config
+[0.970s] copying config/rosbot_bridge.yaml -> /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/rosbot_gazebo/config
+[0.970s] copying config/gz_bridge.yaml -> /home/aimee/RSSGroupProject/install/rosbot_gazebo/share/rosbot_gazebo/config
+[0.970s] running install_egg_info
+[0.972s] Copying ../../../../build/rosbot_gazebo/rosbot_gazebo.egg-info to /home/aimee/RSSGroupProject/install/rosbot_gazebo/lib/python3.10/site-packages/rosbot_gazebo-0.15.2-py3.10.egg-info
+[0.973s] running install_scripts
+[0.984s] writing list of installed files to '/home/aimee/RSSGroupProject/build/rosbot_gazebo/install.log'

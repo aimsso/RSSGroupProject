@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/aimee/Assignment3RSS/ros2_ws/src/husarion_components_description
+CMAKE_SOURCE_DIR = /home/aimee/RSSGroupProject/ros2_ws/src/husarion_components_description
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/aimee/Assignment3RSS/ros2_ws/build/husarion_components_description
+CMAKE_BINARY_DIR = /home/aimee/RSSGroupProject/ros2_ws/build/husarion_components_description
 
 # Utility rule file for husarion_components_description_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/husarion_components_description_uninstall.dir/compiler_depend
 include CMakeFiles/husarion_components_description_uninstall.dir/progress.make
 
 CMakeFiles/husarion_components_description_uninstall:
-	/usr/bin/cmake -P /home/aimee/Assignment3RSS/ros2_ws/build/husarion_components_description/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/aimee/RSSGroupProject/ros2_ws/build/husarion_components_description/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 husarion_components_description_uninstall: CMakeFiles/husarion_components_description_uninstall
 husarion_components_description_uninstall: CMakeFiles/husarion_components_description_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/husarion_components_description_uninstall.dir/clean:
 .PHONY : CMakeFiles/husarion_components_description_uninstall.dir/clean
 
 CMakeFiles/husarion_components_description_uninstall.dir/depend:
-	cd /home/aimee/Assignment3RSS/ros2_ws/build/husarion_components_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aimee/Assignment3RSS/ros2_ws/src/husarion_components_description /home/aimee/Assignment3RSS/ros2_ws/src/husarion_components_description /home/aimee/Assignment3RSS/ros2_ws/build/husarion_components_description /home/aimee/Assignment3RSS/ros2_ws/build/husarion_components_description /home/aimee/Assignment3RSS/ros2_ws/build/husarion_components_description/CMakeFiles/husarion_components_description_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/aimee/RSSGroupProject/ros2_ws/build/husarion_components_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aimee/RSSGroupProject/ros2_ws/src/husarion_components_description /home/aimee/RSSGroupProject/ros2_ws/src/husarion_components_description /home/aimee/RSSGroupProject/ros2_ws/build/husarion_components_description /home/aimee/RSSGroupProject/ros2_ws/build/husarion_components_description /home/aimee/RSSGroupProject/ros2_ws/build/husarion_components_description/CMakeFiles/husarion_components_description_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/husarion_components_description_uninstall.dir/depend
 

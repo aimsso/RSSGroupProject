@@ -1,0 +1,25 @@
+[0.935s] Invoking command in '/home/aimee/RSSGroupProject/ros2_ws/src/b31ys_path_planning': PYTHONPATH=/home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/b31ys_path_planning build --build-base /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build install --record /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/install.log --install-scripts $base/lib/b31ys_path_planning --single-version-externally-managed install_data
+[1.062s] running egg_info
+[1.063s] writing ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/PKG-INFO
+[1.063s] writing dependency_links to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/dependency_links.txt
+[1.064s] writing entry points to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/entry_points.txt
+[1.064s] writing requirements to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/requires.txt
+[1.064s] writing top-level names to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/top_level.txt
+[1.065s] reading manifest file '../../build/b31ys_path_planning/b31ys_path_planning.egg-info/SOURCES.txt'
+[1.065s] writing manifest file '../../build/b31ys_path_planning/b31ys_path_planning.egg-info/SOURCES.txt'
+[1.066s] running build
+[1.066s] running build_py
+[1.066s] running install
+[1.067s] running install_lib
+[1.067s] running install_data
+[1.067s] copying launch/rosbot_wmap.launch.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/launch
+[1.067s] running install_egg_info
+[1.068s] removing '/home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning-0.0.0-py3.10.egg-info' (and everything under it)
+[1.069s] Copying ../../build/b31ys_path_planning/b31ys_path_planning.egg-info to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning-0.0.0-py3.10.egg-info
+[1.069s] running install_scripts
+[1.079s] Installing a_star_planner script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.080s] Installing bfs_planner script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.080s] Installing path_follower script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.080s] Installing prm_planner script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.080s] writing list of installed files to '/home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/install.log'
+[1.211s] Invoked command in '/home/aimee/RSSGroupProject/ros2_ws/src/b31ys_path_planning' returned '0': PYTHONPATH=/home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/b31ys_path_planning build --build-base /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build install --record /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/install.log --install-scripts $base/lib/b31ys_path_planning --single-version-externally-managed install_data

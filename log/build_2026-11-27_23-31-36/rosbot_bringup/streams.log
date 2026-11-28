@@ -1,0 +1,28 @@
+[0.840s] Invoking command in '/home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_bringup': PYTHONPATH=/home/aimee/RSSGroupProject/build/rosbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/RSSGroupProject/install/rosbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/rosbot_bringup build --build-base /home/aimee/RSSGroupProject/build/rosbot_bringup/build install --record /home/aimee/RSSGroupProject/build/rosbot_bringup/install.log --install-scripts $base/lib/rosbot_bringup --single-version-externally-managed install_data
+[0.964s] running egg_info
+[0.964s] creating ../../../../build/rosbot_bringup/rosbot_bringup.egg-info
+[0.964s] writing ../../../../build/rosbot_bringup/rosbot_bringup.egg-info/PKG-INFO
+[0.965s] writing dependency_links to ../../../../build/rosbot_bringup/rosbot_bringup.egg-info/dependency_links.txt
+[0.965s] writing entry points to ../../../../build/rosbot_bringup/rosbot_bringup.egg-info/entry_points.txt
+[0.965s] writing requirements to ../../../../build/rosbot_bringup/rosbot_bringup.egg-info/requires.txt
+[0.965s] writing top-level names to ../../../../build/rosbot_bringup/rosbot_bringup.egg-info/top_level.txt
+[0.965s] writing manifest file '../../../../build/rosbot_bringup/rosbot_bringup.egg-info/SOURCES.txt'
+[0.965s] reading manifest file '../../../../build/rosbot_bringup/rosbot_bringup.egg-info/SOURCES.txt'
+[0.966s] writing manifest file '../../../../build/rosbot_bringup/rosbot_bringup.egg-info/SOURCES.txt'
+[0.966s] running build
+[0.966s] running install
+[0.966s] running install_data
+[0.967s] creating /home/aimee/RSSGroupProject/install/rosbot_bringup/share/ament_index
+[0.967s] creating /home/aimee/RSSGroupProject/install/rosbot_bringup/share/ament_index/resource_index
+[0.967s] creating /home/aimee/RSSGroupProject/install/rosbot_bringup/share/ament_index/resource_index/packages
+[0.967s] copying resource/rosbot_bringup -> /home/aimee/RSSGroupProject/install/rosbot_bringup/share/ament_index/resource_index/packages
+[0.967s] copying package.xml -> /home/aimee/RSSGroupProject/install/rosbot_bringup/share/rosbot_bringup
+[0.967s] creating /home/aimee/RSSGroupProject/install/rosbot_bringup/share/rosbot_bringup/config
+[0.967s] copying config/microros_localhost_only.xml -> /home/aimee/RSSGroupProject/install/rosbot_bringup/share/rosbot_bringup/config
+[0.967s] creating /home/aimee/RSSGroupProject/install/rosbot_bringup/share/rosbot_bringup/launch
+[0.968s] copying launch/bringup.launch.py -> /home/aimee/RSSGroupProject/install/rosbot_bringup/share/rosbot_bringup/launch
+[0.968s] copying launch/microros.launch.py -> /home/aimee/RSSGroupProject/install/rosbot_bringup/share/rosbot_bringup/launch
+[0.968s] running install_egg_info
+[0.972s] Copying ../../../../build/rosbot_bringup/rosbot_bringup.egg-info to /home/aimee/RSSGroupProject/install/rosbot_bringup/lib/python3.10/site-packages/rosbot_bringup-0.15.2-py3.10.egg-info
+[0.974s] running install_scripts
+[0.986s] writing list of installed files to '/home/aimee/RSSGroupProject/build/rosbot_bringup/install.log'

@@ -1,5 +1,0 @@
-[0.043s] Invoking command in '/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_controller:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_utils:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_gazebo:/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_bringup:/home/aimee/Assignment3RSS/ros2_ws/install/b31ys_kalman:/opt/ros/humble /usr/bin/cmake --build /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces -- -j8 -l8
-[0.095s] [ 33%] [32mBuilding CXX object CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o[0m
-[0.127s] [ 66%] [32mBuilding CXX object CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o[0m
-[5.849s] [100%] [32m[1mLinking CXX shared library librosbot_hardware_interfaces.so[0m
-[6.413s] [100%] Built target rosbot_hardware_interfaces

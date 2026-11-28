@@ -1,8 +1,8 @@
-# Install script for directory: /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_joy
+# Install script for directory: /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_joy
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/aimee/Assignment3RSS/ros2_ws/install/rosbot_joy")
+  set(CMAKE_INSTALL_PREFIX "/home/aimee/RSSGroupProject/ros2_ws/install/rosbot_joy")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -44,17 +44,17 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE DIRECTORY FILES
-    "/home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_joy/config"
-    "/home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_joy/launch"
+    "/home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_joy/config"
+    "/home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_joy/launch"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/rosbot_joy")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/rosbot_joy")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/rosbot_joy")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/rosbot_joy")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -62,7 +62,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy/environment" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy/environment" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/ament_prefix_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -70,42 +70,42 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy/environment" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy/environment" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.bash")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.bash")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.zsh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.zsh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/local_setup.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/package.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_environment_hooks/package.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_index/share/ament_index/resource_index/packages/rosbot_joy")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_index/share/ament_index/resource_index/packages/rosbot_joy")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy/cmake" TYPE FILE FILES
-    "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_core/rosbot_joyConfig.cmake"
-    "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/ament_cmake_core/rosbot_joyConfig-version.cmake"
+    "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_core/rosbot_joyConfig.cmake"
+    "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/ament_cmake_core/rosbot_joyConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_joy/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/rosbot_joy" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_joy/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -116,5 +116,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_joy/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_joy/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -1,0 +1,6 @@
+[console_scripts]
+a_star_planner = b31ys_path_planning.a_star_planner_grid:main
+bfs_planner = b31ys_path_planning.bfs_planner_grid:main
+path_follower = b31ys_path_planning.path_follower:main
+prm_planner = b31ys_path_planning.prm_planner:main
+

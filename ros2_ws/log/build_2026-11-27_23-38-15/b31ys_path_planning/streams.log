@@ -1,0 +1,90 @@
+[0.873s] Invoking command in '/home/aimee/RSSGroupProject/ros2_ws/src/b31ys_path_planning': PYTHONPATH=/home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/b31ys_path_planning build --build-base /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build install --record /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/install.log --install-scripts $base/lib/b31ys_path_planning --single-version-externally-managed install_data
+[1.002s] running egg_info
+[1.003s] creating ../../build/b31ys_path_planning/b31ys_path_planning.egg-info
+[1.003s] writing ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/PKG-INFO
+[1.003s] writing dependency_links to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/dependency_links.txt
+[1.004s] writing entry points to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/entry_points.txt
+[1.004s] writing requirements to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/requires.txt
+[1.004s] writing top-level names to ../../build/b31ys_path_planning/b31ys_path_planning.egg-info/top_level.txt
+[1.004s] writing manifest file '../../build/b31ys_path_planning/b31ys_path_planning.egg-info/SOURCES.txt'
+[1.005s] reading manifest file '../../build/b31ys_path_planning/b31ys_path_planning.egg-info/SOURCES.txt'
+[1.005s] writing manifest file '../../build/b31ys_path_planning/b31ys_path_planning.egg-info/SOURCES.txt'
+[1.005s] running build
+[1.005s] running build_py
+[1.005s] creating /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build
+[1.006s] creating /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib
+[1.006s] creating /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] copying b31ys_path_planning/a_star_planner_grid.py -> /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] copying b31ys_path_planning/path_follower.py -> /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] copying b31ys_path_planning/prm_core.py -> /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] copying b31ys_path_planning/__init__.py -> /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] copying b31ys_path_planning/marker_visualisation.py -> /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] copying b31ys_path_planning/bfs_planner_grid.py -> /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] copying b31ys_path_planning/prm_planner.py -> /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning
+[1.006s] running install
+[1.007s] running install_lib
+[1.007s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.007s] copying /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning/a_star_planner_grid.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.007s] copying /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning/path_follower.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.007s] copying /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning/prm_core.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.007s] copying /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning/__init__.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.007s] copying /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning/marker_visualisation.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.007s] copying /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning/bfs_planner_grid.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.007s] copying /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build/lib/b31ys_path_planning/prm_planner.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning
+[1.008s] byte-compiling /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning/a_star_planner_grid.py to a_star_planner_grid.cpython-310.pyc
+[1.009s] byte-compiling /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning/path_follower.py to path_follower.cpython-310.pyc
+[1.009s] byte-compiling /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning/prm_core.py to prm_core.cpython-310.pyc
+[1.010s] byte-compiling /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning/__init__.py to __init__.cpython-310.pyc
+[1.010s] byte-compiling /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning/marker_visualisation.py to marker_visualisation.cpython-310.pyc
+[1.010s] byte-compiling /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning/bfs_planner_grid.py to bfs_planner_grid.cpython-310.pyc
+[1.011s] byte-compiling /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning/prm_planner.py to prm_planner.cpython-310.pyc
+[1.012s] running install_data
+[1.012s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/ament_index
+[1.012s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/ament_index/resource_index
+[1.012s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/ament_index/resource_index/packages
+[1.012s] copying resource/b31ys_path_planning -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/ament_index/resource_index/packages
+[1.012s] copying package.xml -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning
+[1.012s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/launch
+[1.012s] copying launch/a_star_planner.launch.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/launch
+[1.012s] copying launch/map.launch.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/launch
+[1.012s] copying launch/prm_planner.launch.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/launch
+[1.012s] copying launch/rosbot_wmap.launch.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/launch
+[1.012s] copying launch/bfs_planner.launch.py -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/launch
+[1.012s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/maps
+[1.012s] copying maps/my_playground_easy_map_toolbox.yaml -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/maps
+[1.013s] copying maps/my_playground_easy_map.pgm -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/maps
+[1.013s] copying maps/my_playground_easy_map.yaml -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/maps
+[1.013s] copying maps/my_playground_easy_map_toolbox.pgm -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/maps
+[1.013s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/config
+[1.013s] copying config/assignment.rviz -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/config
+[1.013s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/worlds
+[1.013s] copying worlds/turtlebot_playground_easy.world -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/worlds
+[1.013s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models
+[1.013s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k
+[1.013s] copying models/cube_20k/model-1_4.sdf -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k
+[1.013s] copying models/cube_20k/model-1_3.sdf -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k
+[1.013s] copying models/cube_20k/model.sdf -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k
+[1.013s] copying models/cube_20k/model.config -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k
+[1.013s] copying models/cube_20k/model-1_2.sdf -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k
+[1.013s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k/meshes
+[1.013s] copying models/cube_20k/meshes/cube_20k.stl -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/cube_20k/meshes
+[1.015s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier
+[1.015s] copying models/jersey_barrier/model-1_4.sdf -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier
+[1.015s] copying models/jersey_barrier/model.sdf -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier
+[1.015s] copying models/jersey_barrier/model.config -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier
+[1.015s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier/materials
+[1.015s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier/materials/textures
+[1.015s] copying models/jersey_barrier/materials/textures/jersey_barrier_diffuse.png -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier/materials/textures
+[1.015s] copying models/jersey_barrier/materials/textures/jersey_barrier_spec.png -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier/materials/textures
+[1.015s] copying models/jersey_barrier/materials/textures/jersey_barrier.png -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier/materials/textures
+[1.015s] creating /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier/meshes
+[1.015s] copying models/jersey_barrier/meshes/jersey_barrier.dae -> /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/share/b31ys_path_planning/models/jersey_barrier/meshes
+[1.015s] running install_egg_info
+[1.017s] Copying ../../build/b31ys_path_planning/b31ys_path_planning.egg-info to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages/b31ys_path_planning-0.0.0-py3.10.egg-info
+[1.017s] running install_scripts
+[1.032s] Installing a_star_planner script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.032s] Installing bfs_planner script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.032s] Installing path_follower script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.032s] Installing prm_planner script to /home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/b31ys_path_planning
+[1.032s] writing list of installed files to '/home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/install.log'
+[1.052s] Invoked command in '/home/aimee/RSSGroupProject/ros2_ws/src/b31ys_path_planning' returned '0': PYTHONPATH=/home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aimee/RSSGroupProject/ros2_ws/install/b31ys_path_planning/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/b31ys_path_planning build --build-base /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/build install --record /home/aimee/RSSGroupProject/ros2_ws/build/b31ys_path_planning/install.log --install-scripts $base/lib/b31ys_path_planning --single-version-externally-managed install_data

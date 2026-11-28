@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces
+CMAKE_SOURCE_DIR = /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces
+CMAKE_BINARY_DIR = /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces
 
 # Include any dependencies generated for this target.
 include CMakeFiles/rosbot_hardware_interfaces.dir/depend.make
@@ -70,32 +70,32 @@ include CMakeFiles/rosbot_hardware_interfaces.dir/progress.make
 include CMakeFiles/rosbot_hardware_interfaces.dir/flags.make
 
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o: CMakeFiles/rosbot_hardware_interfaces.dir/flags.make
-CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o: /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp
+CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o: /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o: CMakeFiles/rosbot_hardware_interfaces.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o -MF CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o.d -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o -c /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o -MF CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o.d -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.o -c /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp
 
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp > CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp > CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.i
 
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_system.cpp -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_system.cpp.s
 
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o: CMakeFiles/rosbot_hardware_interfaces.dir/flags.make
-CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o: /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp
+CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o: /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o: CMakeFiles/rosbot_hardware_interfaces.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o -MF CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o.d -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o -c /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o -MF CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o.d -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.o -c /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp
 
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp > CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp > CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.i
 
 CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces/src/rosbot_imu_sensor.cpp -o CMakeFiles/rosbot_hardware_interfaces.dir/src/rosbot_imu_sensor.cpp.s
 
 # Object files for target rosbot_hardware_interfaces
 rosbot_hardware_interfaces_OBJECTS = \
@@ -240,7 +240,7 @@ librosbot_hardware_interfaces.so: /opt/ros/humble/lib/librcpputils.so
 librosbot_hardware_interfaces.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 librosbot_hardware_interfaces.so: /opt/ros/humble/lib/librcutils.so
 librosbot_hardware_interfaces.so: CMakeFiles/rosbot_hardware_interfaces.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library librosbot_hardware_interfaces.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library librosbot_hardware_interfaces.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/rosbot_hardware_interfaces.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -252,6 +252,6 @@ CMakeFiles/rosbot_hardware_interfaces.dir/clean:
 .PHONY : CMakeFiles/rosbot_hardware_interfaces.dir/clean
 
 CMakeFiles/rosbot_hardware_interfaces.dir/depend:
-	cd /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles/rosbot_hardware_interfaces.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces/CMakeFiles/rosbot_hardware_interfaces.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/rosbot_hardware_interfaces.dir/depend
 

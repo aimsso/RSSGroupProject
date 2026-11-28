@@ -1,0 +1,19 @@
+[0.018s] Invoking command in '/home/aimee/RSSGroupProject/build/rosbot_description': AMENT_PREFIX_PATH=/home/aimee/RSSGroupProject/install/husarion_components_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aimee/RSSGroupProject/install/husarion_components_description:/home/aimee/turtlebot3_ws/install/turtlebot3_simulations:/home/aimee/turtlebot3_ws/install/turtlebot3_gazebo:/home/aimee/turtlebot3_ws/install/turtlebot3_fake_node:/home/aimee/RSSGroupProject/install/hospital_robot:/opt/ros/humble GAZEBO_MODEL_PATH=/home/aimee/RSSGroupProject/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/opt/ros/humble/share:/home/aimee/RSSGroupProject/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/aimee/RSSGroupProject/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} /usr/bin/cmake /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_description -DCMAKE_INSTALL_PREFIX=/home/aimee/RSSGroupProject/install/rosbot_description
+[0.064s] -- The C compiler identification is GNU 11.4.0
+[0.101s] -- The CXX compiler identification is GNU 11.4.0
+[0.105s] -- Detecting C compiler ABI info
+[0.154s] -- Detecting C compiler ABI info - done
+[0.157s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.158s] -- Detecting C compile features
+[0.158s] -- Detecting C compile features - done
+[0.159s] -- Detecting CXX compiler ABI info
+[0.214s] -- Detecting CXX compiler ABI info - done
+[0.219s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.219s] -- Detecting CXX compile features
+[0.219s] -- Detecting CXX compile features - done
+[0.222s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.302s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.355s] -- Found ament_cmake_pytest: 1.3.14 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[0.688s] -- Configuring done
+[0.689s] -- Generating done
+[0.691s] -- Build files have been written to: /home/aimee/RSSGroupProject/build/rosbot_description

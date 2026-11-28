@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_description
+CMAKE_SOURCE_DIR = /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_description
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_description
+CMAKE_BINARY_DIR = /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_description
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_description /home/aimee/Assignment3RSS/ros2_ws/src/rosbot_ros/rosbot_description /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_description /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_description /home/aimee/Assignment3RSS/ros2_ws/build/rosbot_description/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_description && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_description /home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_description /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_description /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_description /home/aimee/RSSGroupProject/ros2_ws/build/rosbot_description/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 

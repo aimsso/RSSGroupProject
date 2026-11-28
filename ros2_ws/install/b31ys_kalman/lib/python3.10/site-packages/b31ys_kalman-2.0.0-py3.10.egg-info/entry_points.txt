@@ -1,5 +1,0 @@
-[console_scripts]
-fake_sensors = b31ys_kalman.fake_sensors:main
-kalman_filter_template = b31ys_kalman.kalman_filter_template:main
-student_trajectory = b31ys_kalman.student_trajectory:main
-

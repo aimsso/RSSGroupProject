@@ -232,6 +232,6 @@ def generate_launch_description():
             controller_manager_node,
             delayed_controllers_spawner,
             delayed_manipulator_launch,
-            controllers_monitor,
+#            controllers_monitor,
         ]
     )

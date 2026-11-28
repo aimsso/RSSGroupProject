@@ -4,7 +4,6 @@
   <xacro:macro name="controller" params="config_file namespace:=''">
     <gazebo>
       <plugin filename="ign_ros2_control-system" name="ign_ros2_control::IgnitionROS2ControlPlugin">
-        <controller_manager_name>controller_manager</controller_manager_name>
         <parameters>${config_file}</parameters>
         <ros>
           <namespace>${namespace}</namespace>

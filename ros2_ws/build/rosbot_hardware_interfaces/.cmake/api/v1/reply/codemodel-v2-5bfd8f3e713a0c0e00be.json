@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-d133e33c6d2823622426.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rosbot_hardware_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "rosbot_hardware_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosbot_hardware_interfaces-7ded009ad240b75d6822.json",
+					"name" : "rosbot_hardware_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosbot_hardware_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosbot_hardware_interfaces_uninstall-0071298e87287619a2e0.json",
+					"name" : "rosbot_hardware_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7af2a3dd954b91a8b4c0.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/aimee/RSSGroupProject/ros2_ws/build/rosbot_hardware_interfaces",
+		"source" : "/home/aimee/RSSGroupProject/ros2_ws/src/rosbot_ros/rosbot_hardware_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

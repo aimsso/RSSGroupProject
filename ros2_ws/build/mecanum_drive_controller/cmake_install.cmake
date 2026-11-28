@@ -1,8 +1,8 @@
-# Install script for directory: /home/aimee/Assignment3RSS/ros2_ws/src/husarion_controllers/mecanum_drive_controller
+# Install script for directory: /home/aimee/RSSGroupProject/ros2_ws/src/husarion_controllers/mecanum_drive_controller
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/aimee/Assignment3RSS/ros2_ws/install/mecanum_drive_controller")
+  set(CMAKE_INSTALL_PREFIX "/home/aimee/RSSGroupProject/ros2_ws/install/mecanum_drive_controller")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -43,15 +43,15 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/include/mecanum_drive_controller")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/include/mecanum_drive_controller")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/src/husarion_controllers/mecanum_drive_controller/mecanum_drive_plugin.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/src/husarion_controllers/mecanum_drive_controller/mecanum_drive_plugin.xml")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/mecanum_drive_controller" TYPE DIRECTORY FILES "/home/aimee/Assignment3RSS/ros2_ws/src/husarion_controllers/mecanum_drive_controller/include/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/mecanum_drive_controller" TYPE DIRECTORY FILES "/home/aimee/RSSGroupProject/ros2_ws/src/husarion_controllers/mecanum_drive_controller/include/")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -61,7 +61,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libmecanum_drive_controller.so"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE SHARED_LIBRARY FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/libmecanum_drive_controller.so")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE SHARED_LIBRARY FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/libmecanum_drive_controller.so")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libmecanum_drive_controller.so" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/libmecanum_drive_controller.so")
     file(RPATH_CHANGE
@@ -82,15 +82,15 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/environment" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/library_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/environment" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/library_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/mecanum_drive_controller")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/mecanum_drive_controller")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/mecanum_drive_controller")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/mecanum_drive_controller")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -98,7 +98,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/environment" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/environment" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/ament_prefix_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -106,42 +106,42 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/environment" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/environment" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.bash")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.bash")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.zsh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.zsh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/local_setup.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/package.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_environment_hooks/package.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/packages/mecanum_drive_controller")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/packages/mecanum_drive_controller")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/controller_interface__pluginlib__plugin" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/controller_interface__pluginlib__plugin/mecanum_drive_controller")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/controller_interface__pluginlib__plugin" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_index/share/ament_index/resource_index/controller_interface__pluginlib__plugin/mecanum_drive_controller")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake")
     file(DIFFERENT EXPORT_FILE_CHANGED FILES
          "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake"
-         "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/CMakeFiles/Export/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake")
+         "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/CMakeFiles/Export/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake")
     if(EXPORT_FILE_CHANGED)
       file(GLOB OLD_CONFIG_FILES "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport-*.cmake")
       if(OLD_CONFIG_FILES)
@@ -150,29 +150,29 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
       endif()
     endif()
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/CMakeFiles/Export/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/CMakeFiles/Export/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake")
   if("${CMAKE_INSTALL_CONFIG_NAME}" MATCHES "^()$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/CMakeFiles/Export/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport-noconfig.cmake")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/CMakeFiles/Export/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport-noconfig.cmake")
   endif()
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_export_targets/ament_cmake_export_targets-extras.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_export_targets/ament_cmake_export_targets-extras.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller/cmake" TYPE FILE FILES
-    "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_core/mecanum_drive_controllerConfig.cmake"
-    "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/ament_cmake_core/mecanum_drive_controllerConfig-version.cmake"
+    "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_core/mecanum_drive_controllerConfig.cmake"
+    "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/ament_cmake_core/mecanum_drive_controllerConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/Assignment3RSS/ros2_ws/src/husarion_controllers/mecanum_drive_controller/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mecanum_drive_controller" TYPE FILE FILES "/home/aimee/RSSGroupProject/ros2_ws/src/husarion_controllers/mecanum_drive_controller/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -183,5 +183,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/aimee/Assignment3RSS/ros2_ws/build/mecanum_drive_controller/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/aimee/RSSGroupProject/ros2_ws/build/mecanum_drive_controller/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

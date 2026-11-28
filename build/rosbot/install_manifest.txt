@@ -1,0 +1,15 @@
+/home/aimee/RSSGroupProject/install/rosbot/share/ament_index/resource_index/package_run_dependencies/rosbot
+/home/aimee/RSSGroupProject/install/rosbot/share/ament_index/resource_index/parent_prefix_path/rosbot
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/environment/ament_prefix_path.sh
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/environment/ament_prefix_path.dsv
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/environment/path.sh
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/environment/path.dsv
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/local_setup.bash
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/local_setup.sh
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/local_setup.zsh
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/local_setup.dsv
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/package.dsv
+/home/aimee/RSSGroupProject/install/rosbot/share/ament_index/resource_index/packages/rosbot
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/cmake/rosbotConfig.cmake
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/cmake/rosbotConfig-version.cmake
+/home/aimee/RSSGroupProject/install/rosbot/share/rosbot/package.xml
