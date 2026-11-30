@@ -1,5 +1,6 @@
 import os
 
+from launch.substitutions import LaunchConfiguration
 from ament_index_python.packages import get_package_share_directory
 
 from launch import LaunchDescription
@@ -51,6 +52,10 @@ def generate_launch_description():
         'amcl.yaml'
     )
     
+    num_samples = LaunchConfiguration('num_samples')
+    k_neighbours = LaunchConfiguration('k_neighbours')
+    random_seed = LaunchConfiguration('random_seed')
+    robot_radius = LaunchConfiguration('robot_radius')
     
 
     # ---------------------------------------------------------
@@ -181,37 +186,27 @@ def generate_launch_description():
         output='screen',
 
         parameters=[
-            {
-                'student_name':
-                    student_name,
+        {
 
-                'num_samples':
-                    num_samples,
+            'num_samples':
+                num_samples,
 
-                'k_neighbours':
-                    k_neighbours,
+            'k_neighbours':
+                k_neighbours,
 
-                'random_seed':
-                    random_seed,
+            'random_seed':
+                random_seed,
 
-                'robot_radius':
-                    robot_radius,
+            'robot_radius':
+                robot_radius,
 
-                'use_sim_time':
-                    True,
-                }
-            ]
-        )
+            'use_sim_time':
+                True,
+            }
+        ]
+    )
 
     return LaunchDescription([
-        DeclareLaunchArgument(
-                'student_name',
-                description=(
-                    'Student name used to generate '
-                    'a deterministic goal.'
-                )
-            ),
-    
         DeclareLaunchArgument(
             'num_samples',
             default_value='400'
