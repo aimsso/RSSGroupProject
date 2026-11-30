@@ -70,7 +70,7 @@ setup(
                 package_name,
                 'config'
             ),
-            glob('config/*.rviz')
+            glob('config/*')
         ),
 
 
