@@ -27,24 +27,38 @@ apt update && apt install -y ros-humble-slam-toolbox ros-humble-navigation2 \
 rosdep update && rosdep install --from-paths src --ignore-src -r -y --rosdistro humble
 colcon build --symlink-install && source install/setup.bash
 ```
-Rebuild after adding files to `maps/`, `launch/` or `worlds/`.
 
-## Run sim
+## Mapping (default world)
 ```bash
 ros2 launch rosbot_gazebo simulation.launch.py robot_model:=rosbot
-ros2 run teleop_twist_keyboard teleop_twist_keyboard   # 2nd terminal
+ros2 launch b31ys_path_planning slam.launch.py use_sim_time:=true
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ```
+Drive slowly; press `c` / `x` in teleop to slow turning / driving. Fast turns smear the map.
 
-## Mapping
+Save while SLAM is still running:
 ```bash
-ros2 launch slam_toolbox online_async_launch.py use_sim_time:=true
+ros2 run nav2_map_server map_saver_cli -f /root/rss_ws/src/ros2_ws/src/b31ys_path_planning/maps/sim_map
 ```
-In RViz, set Fixed Frame `map`, then add Map `/map` and LaserScan `/scan` (Best Effort).
+Then rebuild.
 
-Drive the whole world, return to the start, then save:
+## Navigation (sim + map + AMCL + PRM + RViz)
 ```bash
-ros2 run nav2_map_server map_saver_cli -f /root/rss_ws/src/b31ys_path_planning/maps/sim_map
+ros2 launch b31ys_path_planning navigation.launch.py
+ros2 launch b31ys_path_planning navigation.launch.py num_samples:=1500 k_neighbours:=15
 ```
+The second form overrides the PRM parameters. Write `robot_radius` as a decimal (e.g. `0.18`).
+
+## Package files
+| File | Purpose |
+|---|---|
+| `config/slam.yaml` | slam_toolbox params; top key matches node name `slam` |
+| `config/amcl.yaml` | AMCL params; initial pose 0,0,0 |
+| `config/assignment.rviz` | Default RViz layout. Save changes to the `src` copy, then rebuild |
+| `maps/sim_map.*` | Saved SLAM map |
+
+- All configs use `/scan`, not `/scan_filtered`.
+- `setup.py` installs `config/*`, `maps/*` and `launch/*.launch.py`.
 
 ## Fixes
 | Problem | Fix |
@@ -53,15 +67,9 @@ ros2 run nav2_map_server map_saver_cli -f /root/rss_ws/src/b31ys_path_planning/m
 | `xhost: command not found` | Run it on the host, not in the container |
 | `robot_model "" is not valid` | Add `robot_model:=rosbot` |
 | `ign_ros2_control-system` plugin fails, robot won't move | Install `ros-humble-ign-ros2-control`, re-source |
-| Hard-coded world path in launch file | Use `FindPackageShare('husarion_gz_worlds')` |
-| Robot falls through floor in office world | Office floor is a thin mesh; use the default world |
+| Office world: robot falls through floor | Thin mesh floor with no ground plane; use the default world |
+| `Parameter file path is not a file` | File missing from `install/`. Check the name (`.yaml` not `.yml`) and the `setup.py` glob, then rebuild |
+| `error: can't copy ... doesn't exist` | Stale symlink after renaming or deleting a file. Run `rm -rf build/b31ys_path_planning install/b31ys_path_planning`, then rebuild |
+| Nav: robot starts in the wrong place on the map | Spawn with the same default pose used when mapping |
 
-Ignore `XDG_RUNTIME_DIR`, `libEGL dri2` and the segfault on Ctrl-C.
-
-## To do
-- [ ] Save SLAM map
-- [ ] PRM: start from TF, goal from `/goal_pose`, safety margin, metrics
-- [ ] Navigation launch: map_server + AMCL + PRM (remove static `map→odom` and office world)
-- [ ] Path follower
-
-*Setup and troubleshooting done with help from Claude (AI).*
+Ignore `XDG_RUNTIME_DIR`, `libEGL dri2`, the RViz GLSL error, the min laser range warning and the segfault on Ctrl-C.
