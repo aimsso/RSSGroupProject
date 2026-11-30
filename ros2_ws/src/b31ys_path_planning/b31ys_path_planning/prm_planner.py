@@ -1,6 +1,4 @@
 #!/usr/bin/env python3
-
-import hashlib
 import math
 
 import numpy as np
@@ -13,6 +11,7 @@ from rclpy.qos import (
     ReliabilityPolicy,
     DurabilityPolicy,
 )
+from tf2_ros import Buffer, TransformListener, TransformException
 
 from geometry_msgs.msg import PoseStamped
 from nav_msgs.msg import OccupancyGrid, Path
@@ -26,14 +25,12 @@ class PRMPlanner(Node):
 
         super().__init__('prm_planner')
 
+        self.tf_buffer = Buffer()
+        self.tf_listener = TransformListener(self.tf_buffer, self)
+
         # -----------------------------------------------------
         # Parameters
         # -----------------------------------------------------
-
-        self.declare_parameter(
-            'student_name',
-            'MScStudent'
-        )
 
         self.declare_parameter(
             'num_samples',
@@ -53,12 +50,6 @@ class PRMPlanner(Node):
         self.declare_parameter(
             'robot_radius',
             0.18
-        )
-
-        self.student_name = (
-            self.get_parameter('student_name')
-            .get_parameter_value()
-            .string_value
         )
 
         self.num_samples = (
@@ -90,12 +81,20 @@ class PRMPlanner(Node):
             0.0,
             0.0
         )
+        
+        # Map information
+        self.width = None
+        self.height = None
+        self.resolution = None
+        self.origin = None
+        self.occupancy = None
 
         # -----------------------------------------------------
         # QoS
         # -----------------------------------------------------
 
         map_qos = QoSProfile(depth=1)
+        goal_qos = QoSProfile(depth=10)
 
         map_qos.reliability = (
             ReliabilityPolicy.RELIABLE
@@ -147,118 +146,21 @@ class PRMPlanner(Node):
             self.map_callback,
             map_qos
         )
-
-        self.planning_started = False
+        
+        self.goal_pose = self.create_subscription(
+            PoseStamped,
+            '/goal_pose',
+            self.goal_callback,
+            goal_qos
+        )
 
         self.get_logger().info(
             'PRM planner ready.'
         )
 
         self.get_logger().info(
-            f'Student name: {self.student_name}'
-        )
-
-        self.get_logger().info(
             'Waiting for map...'
         )
-
-    # =========================================================
-    # Coordinate conversion used only for supplied goal
-    # generation.
-    # =========================================================
-
-    def grid_to_world(
-        self,
-        gx,
-        gy,
-        resolution,
-        origin
-    ):
-
-        wx = (
-            origin[0]
-            + (gx + 0.5) * resolution
-        )
-
-        wy = (
-            origin[1]
-            + (gy + 0.5) * resolution
-        )
-
-        return (
-            wx,
-            wy
-        )
-
-    # =========================================================
-    # Deterministic student-specific goal
-    # =========================================================
-
-    def generate_goal(
-        self,
-        occupancy,
-        resolution,
-        origin
-    ):
-
-        height, width = occupancy.shape
-
-        candidates = []
-
-        for gy in range(height):
-
-            for gx in range(width):
-
-                if occupancy[gy, gx] != 0:
-                    continue
-
-                wx, wy = self.grid_to_world(
-                    gx,
-                    gy,
-                    resolution,
-                    origin
-                )
-
-                distance_from_start = math.hypot(
-                    wx - self.start[0],
-                    wy - self.start[1]
-                )
-
-                # Avoid trivial goals next to the robot.
-                if distance_from_start < 2.0:
-                    continue
-
-                candidates.append(
-                    (
-                        wx,
-                        wy
-                    )
-                )
-
-        if not candidates:
-
-            raise RuntimeError(
-                'No suitable free-space goal candidates found.'
-            )
-
-        # Sort to guarantee deterministic ordering.
-        candidates.sort()
-
-        digest = hashlib.sha256(
-            self.student_name.encode('utf-8')
-        ).hexdigest()
-
-        index = (
-            int(
-                digest[:16],
-                16
-            )
-            % len(candidates)
-        )
-
-        return candidates[index]
-
-    # =========================================================
 
     def publish_pose(
         self,
@@ -331,55 +233,72 @@ class PRMPlanner(Node):
         msg
     ):
 
-        # Only plan once.
-        if self.planning_started:
-            return
-
-        self.planning_started = True
-
         self.get_logger().info(
             'Map received.'
         )
 
-        width = msg.info.width
-        height = msg.info.height
+        self.width = msg.info.width
+        self.height = msg.info.height
 
-        resolution = msg.info.resolution
+        self.resolution = msg.info.resolution
 
-        origin = (
+        self.origin = (
             msg.info.origin.position.x,
             msg.info.origin.position.y
         )
 
-        occupancy = np.array(
+        self.occupancy = np.array(
             msg.data,
             dtype=np.int16
         ).reshape(
             (
-                height,
-                width
+                self.height,
+                self.width
             )
         )
 
+    def goal_callback(self, msg: PoseStamped):
+        self.get_logger().info(
+            f'Received new goal: {msg.pose.position.x}, {msg.pose.position.y}'
+        )
+        
+        if self.occupancy is None:
+            self.get_logger().error(
+                'No map received yet.'
+            )
+            return
+        
         # -----------------------------------------------------
-        # Generate assessed goal
+        # Current robot pose
         # -----------------------------------------------------
 
         try:
 
-            goal = self.generate_goal(
-                occupancy,
-                resolution,
-                origin
+            tf = self.tf_buffer.lookup_transform(
+                'map',
+                'base_link',
+                rclpy.time.Time()
             )
 
-        except RuntimeError as exc:
-
+        except TransformException:
             self.get_logger().error(
-                str(exc)
+                'Failed to get transform from map to base_link.'
             )
-
             return
+
+        robot_x = tf.transform.translation.x
+        robot_y = tf.transform.translation.y
+
+        self.start = (
+            robot_x,
+            robot_y
+        )
+
+        self.goal = (
+            msg.pose.position.x,
+            msg.pose.position.y
+        )
+
 
         self.get_logger().info(
             f'Start: '
@@ -389,8 +308,8 @@ class PRMPlanner(Node):
 
         self.get_logger().info(
             f'Goal: '
-            f'({goal[0]:.2f}, '
-            f'{goal[1]:.2f})'
+            f'({self.goal[0]:.2f}, '
+            f'{self.goal[1]:.2f})'
         )
 
         self.get_logger().info(
@@ -417,7 +336,7 @@ class PRMPlanner(Node):
 
         self.publish_pose(
             self.goal_pub,
-            goal
+            self.goal
         )
 
         # -----------------------------------------------------
@@ -425,9 +344,9 @@ class PRMPlanner(Node):
         # -----------------------------------------------------
 
         prm = PRMCore(
-            occupancy=occupancy,
-            resolution=resolution,
-            origin=origin,
+            occupancy=self.occupancy,
+            resolution=self.resolution,
+            origin=self.origin,
             robot_radius=self.robot_radius
         )
 
@@ -439,7 +358,7 @@ class PRMPlanner(Node):
 
             path = prm.plan(
                 start=self.start,
-                goal=goal,
+                goal=self.goal,
                 num_samples=self.num_samples,
                 k_neighbours=self.k_neighbours,
                 seed=self.random_seed
@@ -487,7 +406,6 @@ class PRMPlanner(Node):
         )
 
         self.publish_path(path)
-
 
 def main(args=None):
 
