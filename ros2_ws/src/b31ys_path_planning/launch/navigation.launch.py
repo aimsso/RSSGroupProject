@@ -6,6 +6,7 @@ from launch import LaunchDescription
 from launch.actions import (
     IncludeLaunchDescription,
     SetEnvironmentVariable,
+    DeclareLaunchArgument
 )
 
 from launch.launch_description_sources import PythonLaunchDescriptionSource
@@ -23,19 +24,9 @@ def generate_launch_description():
         'rosbot_gazebo'
     )
 
-    husarion_worlds_share = get_package_share_directory(
-        'husarion_gz_worlds'
-    )
-
     # ---------------------------------------------------------
     # Assignment resources
     # ---------------------------------------------------------
-
-    world_file = os.path.join(
-        husarion_worlds_share,
-        'worlds',
-        'husarion_office.sdf'
-    )
 
     rviz_file = os.path.join(
         assignment_share,
@@ -47,6 +38,20 @@ def generate_launch_description():
         assignment_share,
         'models'
     )
+    
+    map_file = os.path.join(
+        assignment_share,
+        'maps',
+        'sim_map.yaml'
+    )
+    
+    amcl_config_file = os.path.join(
+        assignment_share,
+        'config',
+        'amcl.yaml'
+    )
+    
+    
 
     # ---------------------------------------------------------
     # Gazebo resource path
@@ -88,21 +93,11 @@ def generate_launch_description():
         launch_arguments={
             'robot_model': 'rosbot',
 
-            'gz_world': world_file,
-
-            'rviz': 'False',
+            'rviz': 'False' ,
 
             'gz_headless_mode': 'False',
 
-            'gz_log_level': '2',
-
-            'x': '0.0',
-            'y': '0.0',
-            'z': '0.0',
-
-            'roll': '0.0',
-            'pitch': '0.0',
-            'yaw': '0.0',
+            'gz_log_level': '2',    
         }.items()
     )
 
@@ -120,8 +115,19 @@ def generate_launch_description():
         parameters=[
             {
                 'use_sim_time': True,
+                'yaml_filename': map_file,
             }
         ]
+    )
+    
+    amcl = Node(
+        package='nav2_amcl',
+        executable='amcl',
+        name='amcl',
+
+        output='screen',
+
+        parameters=[amcl_config_file, {"use_sim_time": True}],
     )
 
     # map_server is a lifecycle node, so activate it automatically
@@ -136,39 +142,9 @@ def generate_launch_description():
             {
                 'autostart': True,
                 'node_names': [
-                    'map_server'
+                    'map_server',
+                    'amcl'
                 ],
-                'use_sim_time': True,
-            }
-        ]
-    )
-
-    # ---------------------------------------------------------
-    # Original assignment assumption:
-    #
-    # map -> odom = identity
-    # ---------------------------------------------------------
-
-    map_to_odom = Node(
-        package='tf2_ros',
-        executable='static_transform_publisher',
-        name='map_to_odom_broadcaster',
-
-        arguments=[
-            '--x', '0.0',
-            '--y', '0.0',
-            '--z', '0.0',
-
-            '--roll', '0.0',
-            '--pitch', '0.0',
-            '--yaw', '0.0',
-
-            '--frame-id', 'map',
-            '--child-frame-id', 'odom',
-        ],
-
-        parameters=[
-            {
                 'use_sim_time': True,
             }
         ]
@@ -196,8 +172,65 @@ def generate_launch_description():
             }
         ]
     )
+    
+    prm_planner = Node(
+        package='b31ys_path_planning',
+        executable='prm_planner',
+        name='prm_planner',
+
+        output='screen',
+
+        parameters=[
+            {
+                'student_name':
+                    student_name,
+
+                'num_samples':
+                    num_samples,
+
+                'k_neighbours':
+                    k_neighbours,
+
+                'random_seed':
+                    random_seed,
+
+                'robot_radius':
+                    robot_radius,
+
+                'use_sim_time':
+                    True,
+                }
+            ]
+        )
 
     return LaunchDescription([
+        DeclareLaunchArgument(
+                'student_name',
+                description=(
+                    'Student name used to generate '
+                    'a deterministic goal.'
+                )
+            ),
+    
+        DeclareLaunchArgument(
+            'num_samples',
+            default_value='400'
+        ),
+
+        DeclareLaunchArgument(
+            'k_neighbours',
+            default_value='12'
+        ),
+
+        DeclareLaunchArgument(
+            'random_seed',
+            default_value='42'
+        ),
+
+        DeclareLaunchArgument(
+            'robot_radius',
+            default_value='0.18'
+        ),
         set_gz_resource_path,
 
         rosbot_simulation,
@@ -205,7 +238,8 @@ def generate_launch_description():
         map_server,
         lifecycle_manager,
 
-        map_to_odom,
+        amcl,
 
         rviz,
+        prm_planner,
     ])
