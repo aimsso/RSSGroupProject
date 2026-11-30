@@ -23,12 +23,17 @@ def generate_launch_description():
         'rosbot_gazebo'
     )
 
+    husarion_worlds_share = get_package_share_directory(
+        'husarion_gz_worlds'
+    )
+
     # ---------------------------------------------------------
     # Assignment resources
     # ---------------------------------------------------------
 
     world_file = os.path.join(
-        '/home/aimee/RSSGroupProject/ros2_ws/src/husarion_gz_worlds/worlds',
+        husarion_worlds_share,
+        'worlds',
         'husarion_office.sdf'
     )
 
