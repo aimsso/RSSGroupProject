@@ -2,6 +2,7 @@
 
 import time
 import rclpy
+import math
 from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy
 
 from geometry_msgs.msg import Twist, PoseStamped
@@ -67,11 +68,28 @@ def main(args=None):
 
             while(node.path == None):
                 rclpy.spin_once(node)
-            current_path = node.path
-            node.path =None
+            new_path = Path()
+            new_path.header = node.path.header
+            poses = node.path.poses
             # smoothed_path = node.smoothPath(node.path)
-           
-            node.followPath(current_path)
+            for index in range(len(poses)-1):
+                distance = math.hypot(poses[index + 1].pose.position.x - poses[index].pose.position.x,poses[index + 1].pose.position.y - poses[index].pose.position.y)
+                steps = max(1, int(distance / 0.05))
+                for step in range(steps):
+                    t = step /steps
+                    x = poses[index].pose.position.x + t * (poses[index + 1].pose.position.x - poses[index].pose.position.x)
+                    y = poses[index].pose.position.y + t * (poses[index + 1].pose.position.y - poses[index].pose.position.y)
+                    p = PoseStamped()
+                    p.header = node.path.header            # same frame_id ('map') and stamp
+                    p.pose.position.x = x
+                    p.pose.position.y = y
+                    p.pose.orientation.w = 1.0
+                    new_path.poses.append(p)
+
+            new_path.poses.append(poses[-1])
+            
+            node.path =None
+            node.followPath(new_path)
             feedback = node.getFeedback()
          
             distance_to_goal = None
