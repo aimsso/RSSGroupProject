@@ -12,7 +12,7 @@ def generate_launch_description():
     slam_params_file_arg = DeclareLaunchArgument(
         'slam_params_file',
         default_value=PathJoinSubstitution(
-            [FindPackageShare("b31ys_path_planning"), 'config', 'slam.yaml']
+            [FindPackageShare("hospital_bot"), 'config', 'slam.yaml']
         ),
         description='Full path to the ROS2 parameters file to use for the slam_toolbox node',
     )

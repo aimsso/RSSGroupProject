@@ -3,7 +3,6 @@ import numpy as np
 import math
 from collections import defaultdict
 import heapq
-from b31ys_path_planning.marker_visualisation import MarkerViz
 
 
 class PRMCore:
@@ -43,7 +42,6 @@ class PRMCore:
         self.resolution = resolution
         self.origin = origin
         self.robot_radius = robot_radius
-        self.markers = MarkerViz(self.origin, self.resolution)
 
 
     def sample_free(
@@ -204,7 +202,6 @@ class PRMCore:
 
         Return [] if no path exists.
         """
-        self.markers.get_logger().info('plan called')
 
         free_samples = self.sample_free(num_samples, seed)
 
@@ -233,11 +230,6 @@ class PRMCore:
                 if self.edge_collision_free(cur_sample, distance[1]):
                     graph[cur_sample].append(distance[1])
                     graph[distance[1]].append(cur_sample)
-
-        
-        #marker publish so that it looks nice in rviz
-        self.markers.publish_markers(graph, free_samples)
-
 
         #A* path search
         paths = self.a_star(start, goal, graph)

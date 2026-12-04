@@ -57,7 +57,7 @@ def main(args=None):
     initial_pose.header.stamp = node.get_clock().now().to_msg()
     initial_pose.pose.position.x = 0.0
     initial_pose.pose.position.y =0.0
-    initial_pose.pose.orientation.z = 1.0
+    initial_pose.pose.orientation.z = 0.0
     initial_pose.pose.orientation.w = 1.0
     node.setInitialPose(initial_pose)
     node.waitUntilNav2Active(navigator='controller_server')
@@ -87,7 +87,10 @@ def main(args=None):
                     new_path.poses.append(p)
 
             new_path.poses.append(poses[-1])
-            
+
+            node.get_logger().info(
+            f'Updated path with {len(new_path.poses)} points.'
+            )
             node.path =None
             node.followPath(new_path)
             feedback = node.getFeedback()

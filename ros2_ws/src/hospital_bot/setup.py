@@ -2,7 +2,7 @@ from setuptools import setup
 from glob import glob
 import os
 
-package_name = 'b31ys_path_planning'
+package_name = 'hospital_bot'
 
 
 def recursive_data_files(directory):
@@ -99,14 +99,8 @@ setup(
 
     entry_points={
         'console_scripts': [
-
-            'a_star_planner = '
-            'b31ys_path_planning.a_star_planner_grid:main',
-
-            'bfs_planner = '
-            'b31ys_path_planning.bfs_planner_grid:main',
-            'path_follower = b31ys_path_planning.path_follower:main',
-            'prm_planner = b31ys_path_planning.prm_planner:main',
+            'path_follower = hospital_bot.path_follower:main',
+            'prm_planner = hospital_bot.prm_planner:main',
         ],
     },
 )

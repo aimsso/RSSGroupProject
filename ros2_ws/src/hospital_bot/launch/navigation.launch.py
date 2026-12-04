@@ -18,7 +18,7 @@ from launch_ros.actions import Node
 def generate_launch_description():
 
     assignment_share = get_package_share_directory(
-        'b31ys_path_planning'
+        'hospital_bot'
     )
 
     rosbot_gazebo_share = get_package_share_directory(
@@ -195,7 +195,7 @@ def generate_launch_description():
     )
     
     prm_planner = Node(
-        package='b31ys_path_planning',
+        package='hospital_bot',
         executable='prm_planner',
         name='prm_planner',
 
@@ -221,6 +221,20 @@ def generate_launch_description():
             }
         ]
     )
+    path_follower = Node(
+            package='hospital_bot',
+            executable='path_follower',
+            name='path_follower',
+    
+            output='screen',
+    
+            parameters=[            
+                {
+                'use_sim_time': True,
+                }
+            ]
+            
+        )
 
 
     return LaunchDescription([
@@ -251,6 +265,7 @@ def generate_launch_description():
 
         amcl,
         nav_controller,
+        path_follower,
 
         rviz,
         prm_planner,

@@ -17,7 +17,7 @@ import rclpy
 from geometry_msgs.msg import PoseStamped
 from nav_msgs.msg import OccupancyGrid, Path
 
-from b31ys_path_planning.prm_core import PRMCore
+from hospital_bot.prm_core import PRMCore
 
 
 class PRMPlanner(Node):
