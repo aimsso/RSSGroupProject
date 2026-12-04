@@ -51,6 +51,12 @@ def generate_launch_description():
         'config',
         'amcl.yaml'
     )
+
+    nav_con_config_file = os.path.join(
+        assignment_share,
+        'config',
+        'param.yaml'
+    )
     
     num_samples = LaunchConfiguration('num_samples')
     k_neighbours = LaunchConfiguration('k_neighbours')
@@ -82,7 +88,7 @@ def generate_launch_description():
     )
 
     # ---------------------------------------------------------
-    # Working Husarion simulation
+    # Working Husarion simulationf
     # ---------------------------------------------------------
 
     rosbot_simulation = IncludeLaunchDescription(
@@ -135,6 +141,15 @@ def generate_launch_description():
         parameters=[amcl_config_file, {"use_sim_time": True}],
     )
 
+    nav_controller = Node(
+                package='nav2_controller',
+                executable='controller_server',
+                output='screen',
+                name='controller_server',
+                # respawn=use_respawn,
+                respawn_delay=2.0,
+                parameters=[nav_con_config_file],)
+
     # map_server is a lifecycle node, so activate it automatically
     lifecycle_manager = Node(
         package='nav2_lifecycle_manager',
@@ -148,7 +163,8 @@ def generate_launch_description():
                 'autostart': True,
                 'node_names': [
                     'map_server',
-                    'amcl'
+                    'amcl',
+                    'controller_server'
                 ],
                 'use_sim_time': True,
             }
@@ -206,6 +222,7 @@ def generate_launch_description():
         ]
     )
 
+
     return LaunchDescription([
         DeclareLaunchArgument(
             'num_samples',
@@ -221,7 +238,6 @@ def generate_launch_description():
             'random_seed',
             default_value='42'
         ),
-
         DeclareLaunchArgument(
             'robot_radius',
             default_value='0.18'
@@ -234,6 +250,7 @@ def generate_launch_description():
         lifecycle_manager,
 
         amcl,
+        nav_controller,
 
         rviz,
         prm_planner,

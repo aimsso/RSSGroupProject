@@ -12,6 +12,7 @@ from rclpy.qos import (
     DurabilityPolicy,
 )
 from tf2_ros import Buffer, TransformListener, TransformException
+import rclpy
 
 from geometry_msgs.msg import PoseStamped
 from nav_msgs.msg import OccupancyGrid, Path
@@ -431,3 +432,7 @@ def main(args=None):
 
 if __name__ == '__main__':
     main()
+
+
+
+
